@@ -1,0 +1,27 @@
+        body {
+            font-family: Arial, sans-serif;
+            padding: 30px;
+            background-color: #f4f4f4;
+        }
+
+        h1 {
+            margin-bottom: 20px;
+        }
+
+        p {
+            font-size: 18px;
+        }
+
+        .secret {
+            display: none;
+            color: rgb(165, 0, 0);
+            font-weight: bold;
+        }
+
+        button {
+            margin-top: 15px;
+            margin-right: 10px;
+            padding: 10px 15px;
+            font-size: 16px;
+            cursor: pointer;
+        }
